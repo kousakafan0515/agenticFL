@@ -35,8 +35,8 @@ workers:
       import_path: libs.harbor_noinstall_agents.agents:NoInstallClaudeCode
       model_name: kimi-k2.5
       env:
-        ANTHROPIC_API_KEY: "$MOONSHOT_KEY"
-        ANTHROPIC_BASE_URL: "https://api.moonshot.ai/anthropic"
+        ANTHROPIC_API_KEY: "$DASHSCOPE_KEY"
+        ANTHROPIC_BASE_URL: "https://dashscope.aliyuncs.com/apps/anthropic"
         ANTHROPIC_MAX_RETRIES: "999"
       kwargs: {}
 
